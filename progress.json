@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:45:49.440Z",
+  "generated_at": "2026-12-11T19:45:52.772Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -220,6 +220,19 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-10-28T17:36:48.831Z",
       "last_pushed_at": "2026-10-28T17:36:48.831Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-01T19:44:13.660Z",
+      "last_pushed_at": "2026-12-01T19:44:13.660Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
