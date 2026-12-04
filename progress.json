@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:45:55.324Z",
+  "generated_at": "2026-12-11T19:45:58.775Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -601,6 +601,56 @@
       "path": "math/0050-positive-definite-matrices-and-quadratic-forms",
       "first_solved_at": "2026-12-02T17:12:41.712Z",
       "last_pushed_at": "2026-12-02T17:12:41.712Z"
+    },
+    "math:961": {
+      "kind": "math",
+      "id": "961",
+      "title": "Limits of 0/0 Forms and L'Hôpital's Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/961",
+      "path": "math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule",
+      "first_solved_at": "2026-12-04T14:02:43.408Z",
+      "last_pushed_at": "2026-12-04T14:02:43.408Z"
+    },
+    "intuition:move-together": {
+      "kind": "intuition",
+      "id": "move-together",
+      "title": "Do they move together?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/move-together",
+      "path": "intuition/move-together-do-they-move-together",
+      "first_solved_at": "2026-12-04T14:55:39.647Z",
+      "last_pushed_at": "2026-12-04T14:55:39.647Z",
+      "language": "python",
+      "lines": 13
+    },
+    "intuition:shared-interests": {
+      "kind": "intuition",
+      "id": "shared-interests",
+      "title": "Shared interests",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/shared-interests",
+      "path": "intuition/shared-interests-shared-interests",
+      "first_solved_at": "2026-12-04T14:58:08.379Z",
+      "last_pushed_at": "2026-12-04T14:58:08.379Z",
+      "language": "python",
+      "lines": 4
+    },
+    "intuition:best-direction": {
+      "kind": "intuition",
+      "id": "best-direction",
+      "title": "The best single direction",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/best-direction",
+      "path": "intuition/best-direction-the-best-single-direction",
+      "first_solved_at": "2026-12-04T15:41:49.630Z",
+      "last_pushed_at": "2026-12-04T15:41:49.630Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
