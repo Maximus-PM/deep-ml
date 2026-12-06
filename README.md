@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**84** solved · 28 problems · 0 labs · 25 math · 31 intuition
+**114** solved · 42 problems · 0 labs · 36 math · 36 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,9 +13,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-10-28 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
+| [Calculate Conditional Probability from Data](https://www.deep-ml.com/problems/168) | easy | 2026-12-06 | [solution](problems/0168-calculate-conditional-probability-from-data) |
 | [Calculate Cosine Similarity Between Vectors](https://www.deep-ml.com/problems/76) | easy | 2026-12-05 | [solution](problems/0076-calculate-cosine-similarity-between-vectors) |
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-12-05 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Check Linear Independence of Vectors](https://www.deep-ml.com/problems/331) | easy | 2026-12-05 | [solution](problems/0331-check-linear-independence-of-vectors) |
+| [Compute the Cross Product of Two 3D Vectors](https://www.deep-ml.com/problems/118) | easy | 2026-12-06 | [solution](problems/0118-compute-the-cross-product-of-two-3d-vectors) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-05 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Descriptive Statistics Calculator](https://www.deep-ml.com/problems/78) | easy | 2026-12-05 | [solution](problems/0078-descriptive-statistics-calculator) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-10-28 | [solution](problems/0083-dot-product-calculator) |
@@ -25,21 +27,33 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-12-05 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-12-05 | [solution](problems/0308-gradient-direction-and-magnitude) |
 | [Implement Orthogonal Projection of a Vector onto a Line](https://www.deep-ml.com/problems/66) | easy | 2026-12-05 | [solution](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line) |
+| [Implement ReLU Activation Function](https://www.deep-ml.com/problems/42) | easy | 2026-12-06 | [solution](problems/0042-implement-relu-activation-function) |
 | [Matrix Determinant & Trace](https://www.deep-ml.com/problems/195) | easy | 2026-12-05 | [solution](problems/0195-matrix-determinant-trace) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-10-28 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Min-Max Scaling of Feature Values](https://www.deep-ml.com/problems/112) | easy | 2026-12-06 | [solution](problems/0112-min-max-scaling-of-feature-values) |
 | [Numerical Derivatives: Forward, Centered and Second Differences](https://www.deep-ml.com/problems/2854) | easy | 2026-12-10 | [solution](problems/2854-numerical-derivatives-forward-centered-and-second-differences) |
+| [Random Rotation Matrix and a Rotation Layer](https://www.deep-ml.com/problems/1190) | easy | 2026-12-06 | [solution](problems/1190-random-rotation-matrix-and-a-rotation-layer) |
+| [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-06 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Recursive Least Squares for Simple Linear Regression](https://www.deep-ml.com/problems/1820) | easy | 2026-12-05 | [solution](problems/1820-recursive-least-squares-for-simple-linear-regression) |
+| [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-06 | [solution](problems/0024-single-neuron) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-10-28 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-05 | [solution](problems/0121-vector-element-wise-sum) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-12-05 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
+| [2D Translation Matrix Implementation](https://www.deep-ml.com/problems/55) | medium | 2026-12-06 | [solution](problems/0055-2d-translation-matrix-implementation) |
+| [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-12-06 | [solution](problems/0079-binomial-distribution-probability) |
+| [Check if Matrix is Positive Definite](https://www.deep-ml.com/problems/332) | medium | 2026-12-06 | [solution](problems/0332-check-if-matrix-is-positive-definite) |
 | [Cholesky Decomposition](https://www.deep-ml.com/problems/334) | medium | 2026-12-05 | [solution](problems/0334-cholesky-decomposition) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-10 | [solution](problems/0205-entropy-cross-entropy) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2026-12-05 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [LU Decomposition of a Square Matrix](https://www.deep-ml.com/problems/333) | medium | 2026-12-05 | [solution](problems/0333-lu-decomposition-of-a-square-matrix) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-10-28 | [solution](problems/0009-matrix-times-matrix) |
 | [Mutual Information](https://www.deep-ml.com/problems/204) | medium | 2026-12-10 | [solution](problems/0204-mutual-information) |
+| [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-06 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Partial Derivatives of Multivariable Functions](https://www.deep-ml.com/problems/215) | medium | 2026-12-05 | [solution](problems/0215-partial-derivatives-of-multivariable-functions) |
+| [Product Rule for Derivatives](https://www.deep-ml.com/problems/309) | medium | 2026-12-06 | [solution](problems/0309-product-rule-for-derivatives) |
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-12-05 | [solution](problems/0312-quotient-rule-for-derivatives) |
+| [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-12-06 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
+| [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-12-06 | [solution](problems/0842-standardscaler-fit-and-transform) |
 
 ## Math
 
@@ -51,24 +65,35 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-02 | [solution](math/0005-gradient-descent-updates) |
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-12-02 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-10-28 | [solution](math/0009-matrix-basics) |
+| [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-06 | [solution](math/0030-ml-workflow-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-05 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-10-28 | [solution](math/0007-vector-operations) |
+| [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-06 | [solution](math/0004-backpropagation-and-the-chain-rule) |
+| [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-06 | [solution](math/0020-bayes-theorem) |
+| [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-06 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
+| [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-06 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-12-05 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-12-02 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-02 | [solution](math/0011-determinants-and-trace) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-10 | [solution](math/0024-information-theory-entropy) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-10-28 | [solution](math/0012-inverse-and-rank) |
+| [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-05 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Limits of 0/0 Forms and L'Hôpital's Rule](https://www.deep-ml.com/math-problems/961) | medium | 2026-12-04 | [solution](math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule) |
+| [Matrix Calculus Identities](https://www.deep-ml.com/math-problems/35) | medium | 2026-12-06 | [solution](math/0035-matrix-calculus-identities) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-10-28 | [solution](math/0010-matrix-multiplication) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-02 | [solution](math/0002-multivariate-calculus) |
+| [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-06 | [solution](math/0003-neural-network-derivatives) |
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-12-02 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-12-02 | [solution](math/0014-orthogonality-and-projections) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-12-02 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-12-05 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-28 | [solution](math/0013-solving-linear-systems) |
 | [Substitution and Integration by Parts: ln x, Gamma Integrals and the Laplace Density](https://www.deep-ml.com/math-problems/624) | medium | 2026-12-02 | [solution](math/0624-substitution-and-integration-by-parts-ln-x-gamma-integrals-and-the-laplace-density) |
+| [The Four Fundamental Subspaces](https://www.deep-ml.com/math-problems/46) | medium | 2026-12-06 | [solution](math/0046-the-four-fundamental-subspaces) |
+| [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-12-06 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-02 | [solution](math/0008-vector-norms-and-linear-independence) |
+| [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-06 | [solution](math/0016-eigendecomposition-and-svd) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-28 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 
 ## Intuition
@@ -80,16 +105,20 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-02 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-02 | [solution](intuition/average-speed-average-speed) |
 | [Best question to ask](https://www.deep-ml.com/intuition/best-question) | easy | 2026-12-10 | [solution](intuition/best-question-best-question-to-ask) |
+| [Calls per minute](https://www.deep-ml.com/intuition/calls-per-minute) | easy | 2026-12-06 | [solution](intuition/calls-per-minute-calls-per-minute) |
+| [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-06 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-04 | [solution](intuition/move-together-do-they-move-together) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-02 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-01 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
+| [How many typos?](https://www.deep-ml.com/intuition/how-many-typos) | easy | 2026-12-06 | [solution](intuition/how-many-typos-how-many-typos) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-02 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-02 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-02 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-05 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-02 | [solution](intuition/invent-the-score-invent-the-score) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-05 | [solution](intuition/king-minus-man-king-man-woman) |
+| [Listen to your friends](https://www.deep-ml.com/intuition/listen-to-your-friends) | easy | 2026-12-06 | [solution](intuition/listen-to-your-friends-listen-to-your-friends) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-02 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-02 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-02 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
@@ -103,6 +132,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-02 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-05 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-02 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
+| [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-06 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-02 | [solution](intuition/which-words-matter-which-words-matter) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-02 | [solution](intuition/who-did-better-who-did-better) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-05 | [solution](intuition/yes-or-no-yes-or-no-chances) |
