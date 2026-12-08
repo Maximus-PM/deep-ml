@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**141** solved · 51 problems · 0 labs · 37 math · 53 intuition
+**159** solved · 51 problems · 0 labs · 38 math · 70 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -72,6 +72,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-05 | [solution](math/0018-descriptive-statistics) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-05 | [solution](math/0033-expectation-and-variance-algebra) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-02 | [solution](math/0005-gradient-descent-updates) |
+| [Logarithm Basics for ML: Exponents, Rules and Log-Probabilities](https://www.deep-ml.com/math-problems/962) | easy | 2026-12-08 | [solution](math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities) |
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-12-02 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-10-28 | [solution](math/0009-matrix-basics) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-06 | [solution](math/0030-ml-workflow-basics) |
@@ -117,6 +118,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Best question to ask](https://www.deep-ml.com/intuition/best-question) | easy | 2026-12-10 | [solution](intuition/best-question-best-question-to-ask) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-07 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Calls per minute](https://www.deep-ml.com/intuition/calls-per-minute) | easy | 2026-12-06 | [solution](intuition/calls-per-minute-calls-per-minute) |
+| [Collect them all](https://www.deep-ml.com/intuition/collect-them-all) | easy | 2026-12-08 | [solution](intuition/collect-them-all-collect-them-all) |
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-06 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-07 | [solution](intuition/temperature-confident-or-cautious) |
 | [Cut the long tail](https://www.deep-ml.com/intuition/cut-the-long-tail) | easy | 2026-12-07 | [solution](intuition/cut-the-long-tail-cut-the-long-tail) |
@@ -126,36 +128,52 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-01 | [solution](intuition/fair-share-fair-share) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-07 | [solution](intuition/find-the-edges-find-the-edges) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
+| [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-08 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
+| [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-08 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-07 | [solution](intuition/how-many-heads-how-many-heads) |
+| [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-08 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
 | [How many typos?](https://www.deep-ml.com/intuition/how-many-typos) | easy | 2026-12-06 | [solution](intuition/how-many-typos-how-many-typos) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-02 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-02 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-02 | [solution](intuition/how-sure-how-sure-is-the-average) |
+| [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-08 | [solution](intuition/how-surprising-how-surprising) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-05 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-02 | [solution](intuition/invent-the-score-invent-the-score) |
+| [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-08 | [solution](intuition/is-it-luck-is-it-luck) |
+| [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-08 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-05 | [solution](intuition/king-minus-man-king-man-woman) |
+| [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-08 | [solution](intuition/leave-room-leave-room) |
 | [Listen to your friends](https://www.deep-ml.com/intuition/listen-to-your-friends) | easy | 2026-12-06 | [solution](intuition/listen-to-your-friends-listen-to-your-friends) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-02 | [solution](intuition/match-score-match-score) |
+| [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-08 | [solution](intuition/never-say-never-never-say-never) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-02 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-07 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-07 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
+| [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-08 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-02 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-07 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-04 | [solution](intuition/shared-interests-shared-interests) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-05 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
+| [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-08 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-05 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-04 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-02 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-07 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-07 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
+| [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-08 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-02 | [solution](intuition/the-shadow-the-shadow) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-07 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-05 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-07 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
+| [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-08 | [solution](intuition/too-small-to-store-too-small-to-store) |
+| [Two clues](https://www.deep-ml.com/intuition/two-clues) | easy | 2026-12-08 | [solution](intuition/two-clues-two-clues) |
+| [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-08 | [solution](intuition/two-for-two-two-for-two) |
+| [Two pizza shops](https://www.deep-ml.com/intuition/two-pizza-shops) | easy | 2026-12-08 | [solution](intuition/two-pizza-shops-two-pizza-shops) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-02 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-07 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-05 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Where does the weather settle?](https://www.deep-ml.com/intuition/where-does-the-weather-settle) | easy | 2026-12-07 | [solution](intuition/where-does-the-weather-settle-where-does-the-weather-settle) |
+| [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-08 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-02 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 | [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-06 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-02 | [solution](intuition/which-words-matter-which-words-matter) |
