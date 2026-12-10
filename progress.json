@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:41:47.368Z",
+  "generated_at": "2026-12-10T19:49:22.953Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -37,6 +37,19 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-12-10T19:41:46.361Z",
       "last_pushed_at": "2026-12-10T19:41:46.361Z"
+    },
+    "problem:205": {
+      "kind": "problem",
+      "id": "205",
+      "title": "Entropy & Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Information Theory",
+      "url": "https://www.deep-ml.com/problems/205",
+      "path": "problems/0205-entropy-cross-entropy",
+      "first_solved_at": "2026-12-10T19:49:21.919Z",
+      "last_pushed_at": "2026-12-10T19:49:21.919Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
