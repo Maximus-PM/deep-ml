@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**172** solved · 64 problems · 0 labs · 38 math · 70 intuition
+**200** solved · 84 problems · 0 labs · 40 math · 76 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,17 +25,37 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Empirical Probability Mass Function (PMF)](https://www.deep-ml.com/problems/184) | easy | 2026-12-05 | [solution](problems/0184-empirical-probability-mass-function-pmf) |
 | [Entropy Accounting for a Joint Table](https://www.deep-ml.com/problems/1732) | easy | 2026-12-10 | [solution](problems/1732-entropy-accounting-for-a-joint-table) |
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-12-05 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
+| [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-10 | [solution](problems/1103-filter-rows-with-where) |
+| [GeLU Activation Function ](https://www.deep-ml.com/problems/147) | easy | 2026-12-10 | [solution](problems/0147-gelu-activation-function) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-12-05 | [solution](problems/0308-gradient-direction-and-magnitude) |
 | [Implement Orthogonal Projection of a Vector onto a Line](https://www.deep-ml.com/problems/66) | easy | 2026-12-05 | [solution](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line) |
 | [Implement ReLU Activation Function](https://www.deep-ml.com/problems/42) | easy | 2026-12-06 | [solution](problems/0042-implement-relu-activation-function) |
+| [Implement SwiGLU activation function](https://www.deep-ml.com/problems/156) | easy | 2026-12-10 | [solution](problems/0156-implement-swiglu-activation-function) |
+| [Implement the ELU Activation Function](https://www.deep-ml.com/problems/97) | easy | 2026-12-10 | [solution](problems/0097-implement-the-elu-activation-function) |
+| [Implement the Hard Sigmoid Activation Function](https://www.deep-ml.com/problems/96) | easy | 2026-12-10 | [solution](problems/0096-implement-the-hard-sigmoid-activation-function) |
+| [Implement the Hardtanh Activation Function](https://www.deep-ml.com/problems/266) | easy | 2026-12-10 | [solution](problems/0266-implement-the-hardtanh-activation-function) |
+| [Implement the Mish Activation Function](https://www.deep-ml.com/problems/262) | easy | 2026-12-10 | [solution](problems/0262-implement-the-mish-activation-function) |
+| [Implement the SELU Activation Function](https://www.deep-ml.com/problems/103) | easy | 2026-12-10 | [solution](problems/0103-implement-the-selu-activation-function) |
+| [Implement the Softplus Activation Function](https://www.deep-ml.com/problems/99) | easy | 2026-12-10 | [solution](problems/0099-implement-the-softplus-activation-function) |
+| [Implement the Softsign Activation Function](https://www.deep-ml.com/problems/100) | easy | 2026-12-10 | [solution](problems/0100-implement-the-softsign-activation-function) |
+| [Implement the Square ReLU Activation Function](https://www.deep-ml.com/problems/373) | easy | 2026-12-10 | [solution](problems/0373-implement-the-square-relu-activation-function) |
+| [Implement the Swish Activation Function](https://www.deep-ml.com/problems/102) | easy | 2026-12-10 | [solution](problems/0102-implement-the-swish-activation-function) |
+| [Implement the Tanh Activation Function](https://www.deep-ml.com/problems/264) | easy | 2026-12-10 | [solution](problems/0264-implement-the-tanh-activation-function) |
+| [L2 Normalization Along an Axis](https://www.deep-ml.com/problems/1022) | easy | 2026-12-10 | [solution](problems/1022-l2-normalization-along-an-axis) |
+| [Leaky ReLU Activation Function](https://www.deep-ml.com/problems/44) | easy | 2026-12-10 | [solution](problems/0044-leaky-relu-activation-function) |
 | [Matrix Determinant & Trace](https://www.deep-ml.com/problems/195) | easy | 2026-12-05 | [solution](problems/0195-matrix-determinant-trace) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-10-28 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Min-Max Scaling of Feature Values](https://www.deep-ml.com/problems/112) | easy | 2026-12-06 | [solution](problems/0112-min-max-scaling-of-feature-values) |
 | [Numerical Derivatives: Forward, Centered and Second Differences](https://www.deep-ml.com/problems/2854) | easy | 2026-12-10 | [solution](problems/2854-numerical-derivatives-forward-centered-and-second-differences) |
+| [Pairwise Cosine Similarity Matrix](https://www.deep-ml.com/problems/1072) | easy | 2026-12-10 | [solution](problems/1072-pairwise-cosine-similarity-matrix) |
 | [Random Rotation Matrix and a Rotation Layer](https://www.deep-ml.com/problems/1190) | easy | 2026-12-06 | [solution](problems/1190-random-rotation-matrix-and-a-rotation-layer) |
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-06 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Recursive Least Squares for Simple Linear Regression](https://www.deep-ml.com/problems/1820) | easy | 2026-12-05 | [solution](problems/1820-recursive-least-squares-for-simple-linear-regression) |
+| [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-12-10 | [solution](problems/1105-remove-duplicates-with-distinct) |
+| [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-10 | [solution](problems/1101-select-all-rows) |
+| [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-10 | [solution](problems/1102-select-specific-columns) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-06 | [solution](problems/0024-single-neuron) |
+| [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-10 | [solution](problems/1104-sort-results-with-order-by) |
 | [Tensor Puzzle: Circular Roll by One](https://www.deep-ml.com/problems/1277) | easy | 2026-12-09 | [solution](problems/1277-tensor-puzzle-circular-roll-by-one) |
 | [Tensor Puzzle: Extract the Diagonal](https://www.deep-ml.com/problems/1271) | easy | 2026-12-07 | [solution](problems/1271-tensor-puzzle-extract-the-diagonal) |
 | [Tensor Puzzle: First-Order Difference](https://www.deep-ml.com/problems/1275) | easy | 2026-12-07 | [solution](problems/1275-tensor-puzzle-first-order-difference) |
@@ -91,7 +111,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-06 | [solution](math/0030-ml-workflow-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-05 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-10-28 | [solution](math/0007-vector-operations) |
+| [What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant](https://www.deep-ml.com/math-problems/277) | easy | 2026-12-10 | [solution](math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-12-07 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
+| [XOR with Threshold Units, and Why Linear Layers Collapse](https://www.deep-ml.com/math-problems/469) | easy | 2026-12-10 | [solution](math/0469-xor-with-threshold-units-and-why-linear-layers-collapse) |
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-06 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-06 | [solution](math/0020-bayes-theorem) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-06 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
@@ -137,12 +159,14 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Cut the long tail](https://www.deep-ml.com/intuition/cut-the-long-tail) | easy | 2026-12-07 | [solution](intuition/cut-the-long-tail-cut-the-long-tail) |
 | [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-07 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-04 | [solution](intuition/move-together-do-they-move-together) |
+| [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-10 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-02 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-01 | [solution](intuition/fair-share-fair-share) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-07 | [solution](intuition/find-the-edges-find-the-edges) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-08 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-08 | [solution](intuition/how-confused-how-confused-is-the-model) |
+| [How far can it see?](https://www.deep-ml.com/intuition/how-far-can-it-see) | easy | 2026-12-10 | [solution](intuition/how-far-can-it-see-how-far-can-it-see) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-07 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-08 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
 | [How many typos?](https://www.deep-ml.com/intuition/how-many-typos) | easy | 2026-12-06 | [solution](intuition/how-many-typos-how-many-typos) |
@@ -154,19 +178,23 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-02 | [solution](intuition/invent-the-score-invent-the-score) |
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-08 | [solution](intuition/is-it-luck-is-it-luck) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-08 | [solution](intuition/fair-price-is-the-bet-worth-it) |
+| [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-10 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-05 | [solution](intuition/king-minus-man-king-man-woman) |
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-08 | [solution](intuition/leave-room-leave-room) |
 | [Listen to your friends](https://www.deep-ml.com/intuition/listen-to-your-friends) | easy | 2026-12-06 | [solution](intuition/listen-to-your-friends-listen-to-your-friends) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-02 | [solution](intuition/match-score-match-score) |
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-08 | [solution](intuition/never-say-never-never-say-never) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-02 | [solution](intuition/odd-one-out-odd-one-out) |
+| [Output size](https://www.deep-ml.com/intuition/output-size) | easy | 2026-12-10 | [solution](intuition/output-size-output-size) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-07 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-07 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
+| [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2026-12-10 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
 | [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-08 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-02 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-07 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-04 | [solution](intuition/shared-interests-shared-interests) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-05 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
+| [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-10 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-08 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-05 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-04 | [solution](intuition/best-direction-the-best-single-direction) |
