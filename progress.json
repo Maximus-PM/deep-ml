@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:49:22.953Z",
+  "generated_at": "2026-12-10T19:57:10.550Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -50,6 +50,19 @@
       "last_pushed_at": "2026-12-10T19:49:21.919Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:204": {
+      "kind": "problem",
+      "id": "204",
+      "title": "Mutual Information",
+      "difficulty": "medium",
+      "category": "Information Theory",
+      "url": "https://www.deep-ml.com/problems/204",
+      "path": "problems/0204-mutual-information",
+      "first_solved_at": "2026-12-10T19:57:09.276Z",
+      "last_pushed_at": "2026-12-10T19:57:09.276Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
