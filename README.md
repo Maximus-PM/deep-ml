@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 3 problems · 0 labs · 1 math · 1 intuition
+**6** solved · 4 problems · 0 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-12-10 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
+| [Entropy Accounting for a Joint Table](https://www.deep-ml.com/problems/1732) | easy | 2026-12-10 | [solution](problems/1732-entropy-accounting-for-a-joint-table) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-10 | [solution](problems/0205-entropy-cross-entropy) |
 | [Mutual Information](https://www.deep-ml.com/problems/204) | medium | 2026-12-10 | [solution](problems/0204-mutual-information) |
 
