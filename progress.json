@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:38:03.675Z",
+  "generated_at": "2026-12-10T19:41:47.368Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -26,6 +26,17 @@
       "last_pushed_at": "2026-12-10T19:38:02.482Z",
       "language": "python",
       "lines": 27
+    },
+    "math:24": {
+      "kind": "math",
+      "id": "24",
+      "title": "Information Theory: Entropy",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/24",
+      "path": "math/0024-information-theory-entropy",
+      "first_solved_at": "2026-12-10T19:41:46.361Z",
+      "last_pushed_at": "2026-12-10T19:41:46.361Z"
     }
   }
 }
