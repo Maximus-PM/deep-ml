@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:19:29.525Z",
+  "generated_at": "2026-12-11T20:19:31.865Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2183,7 +2183,7 @@
       "url": "https://www.deep-ml.com/math-problems/277",
       "path": "math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant",
       "first_solved_at": "2026-12-10T07:50:04.096Z",
-      "last_pushed_at": "2026-12-10T07:50:04.096Z"
+      "last_pushed_at": "2026-12-11T20:19:31.862Z"
     },
     "math:469": {
       "kind": "math",
@@ -2194,7 +2194,7 @@
       "url": "https://www.deep-ml.com/math-problems/469",
       "path": "math/0469-xor-with-threshold-units-and-why-linear-layers-collapse",
       "first_solved_at": "2026-12-10T10:39:09.118Z",
-      "last_pushed_at": "2026-12-10T10:39:09.118Z"
+      "last_pushed_at": "2026-12-11T20:19:31.863Z"
     },
     "problem:44": {
       "kind": "problem",
