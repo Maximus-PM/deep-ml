@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:19:26.346Z",
+  "generated_at": "2026-12-11T20:19:29.525Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2520,6 +2520,32 @@
       "last_pushed_at": "2026-12-10T13:42:02.758Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:1220": {
+      "kind": "problem",
+      "id": "1220",
+      "title": "Create and Inspect a Tensor",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1220",
+      "path": "problems/1220-create-and-inspect-a-tensor",
+      "first_solved_at": "2026-12-11T20:08:51.759Z",
+      "last_pushed_at": "2026-12-11T20:08:51.759Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:small-change-big-matrix": {
+      "kind": "intuition",
+      "id": "small-change-big-matrix",
+      "title": "A small change to a big matrix",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/small-change-big-matrix",
+      "path": "intuition/small-change-big-matrix-a-small-change-to-a-big-matrix",
+      "first_solved_at": "2026-12-11T20:15:56.702Z",
+      "last_pushed_at": "2026-12-11T20:15:56.702Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
