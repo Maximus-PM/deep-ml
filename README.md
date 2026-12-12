@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**202** solved · 85 problems · 0 labs · 40 math · 77 intuition
+**215** solved · 92 problems · 0 labs · 43 math · 80 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,9 +17,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Cosine Similarity Between Vectors](https://www.deep-ml.com/problems/76) | easy | 2026-12-05 | [solution](problems/0076-calculate-cosine-similarity-between-vectors) |
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-12-05 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Check Linear Independence of Vectors](https://www.deep-ml.com/problems/331) | easy | 2026-12-05 | [solution](problems/0331-check-linear-independence-of-vectors) |
+| [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-12 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [Compute the Cross Product of Two 3D Vectors](https://www.deep-ml.com/problems/118) | easy | 2026-12-06 | [solution](problems/0118-compute-the-cross-product-of-two-3d-vectors) |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2026-12-11 | [solution](problems/1220-create-and-inspect-a-tensor) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-05 | [solution](problems/0116-derivative-of-a-polynomial) |
+| [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-12-12 | [solution](problems/0217-derivatives-of-activation-functions) |
 | [Descriptive Statistics Calculator](https://www.deep-ml.com/problems/78) | easy | 2026-12-05 | [solution](problems/0078-descriptive-statistics-calculator) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-10-28 | [solution](problems/0083-dot-product-calculator) |
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-12-10 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
@@ -71,15 +73,19 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Stack Two Vectors as Rows](https://www.deep-ml.com/problems/1276) | easy | 2026-12-07 | [solution](problems/1276-tensor-puzzle-stack-two-vectors-as-rows) |
 | [Tensor Puzzle: Sum a Vector with a Dot Product](https://www.deep-ml.com/problems/1269) | easy | 2026-12-07 | [solution](problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product) |
 | [Tensor Puzzle: Upper-Triangular Ones Matrix](https://www.deep-ml.com/problems/1273) | easy | 2026-12-07 | [solution](problems/1273-tensor-puzzle-upper-triangular-ones-matrix) |
+| [Thanksgiving Feast Predictor: Softmax for Dish Selection](https://www.deep-ml.com/problems/216) | easy | 2026-12-12 | [solution](problems/0216-thanksgiving-feast-predictor-softmax-for-dish-selection) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-10-28 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-05 | [solution](problems/0121-vector-element-wise-sum) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-12-05 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [2D Translation Matrix Implementation](https://www.deep-ml.com/problems/55) | medium | 2026-12-06 | [solution](problems/0055-2d-translation-matrix-implementation) |
 | [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-12-06 | [solution](problems/0079-binomial-distribution-probability) |
+| [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-12 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Check if Matrix is Positive Definite](https://www.deep-ml.com/problems/332) | medium | 2026-12-06 | [solution](problems/0332-check-if-matrix-is-positive-definite) |
 | [Cholesky Decomposition](https://www.deep-ml.com/problems/334) | medium | 2026-12-05 | [solution](problems/0334-cholesky-decomposition) |
 | [Distance to the Previous and Next True, Vectorized](https://www.deep-ml.com/problems/2195) | medium | 2026-12-09 | [solution](problems/2195-distance-to-the-previous-and-next-true-vectorized) |
+| [Dot Product of Two Sparse Vectors](https://www.deep-ml.com/problems/1163) | medium | 2026-12-12 | [solution](problems/1163-dot-product-of-two-sparse-vectors) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-10 | [solution](problems/0205-entropy-cross-entropy) |
+| [Find Captain Redbeard's Hidden Treasure](https://www.deep-ml.com/problems/127) | medium | 2026-12-12 | [solution](problems/0127-find-captain-redbeard-s-hidden-treasure) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2026-12-05 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [LU Decomposition of a Square Matrix](https://www.deep-ml.com/problems/333) | medium | 2026-12-05 | [solution](problems/0333-lu-decomposition-of-a-square-matrix) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-10-28 | [solution](problems/0009-matrix-times-matrix) |
@@ -90,6 +96,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-12-05 | [solution](problems/0312-quotient-rule-for-derivatives) |
 | [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-12-06 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-12-06 | [solution](problems/0842-standardscaler-fit-and-transform) |
+| [Stochastic Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/802) | medium | 2026-12-12 | [solution](problems/0802-stochastic-gradient-descent-step-for-linear-regression) |
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-12-09 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |
 | [Tensor Puzzle: Compress — Keep True Positions](https://www.deep-ml.com/problems/1279) | medium | 2026-12-09 | [solution](problems/1279-tensor-puzzle-compress-keep-true-positions) |
 | [Tensor Puzzle: Cumulative Sum via Triangular Matmul](https://www.deep-ml.com/problems/1274) | medium | 2026-12-07 | [solution](problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul) |
@@ -122,6 +129,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-12-05 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-12-02 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-02 | [solution](math/0011-determinants-and-trace) |
+| [Gram–Schmidt and Orthonormal Bases](https://www.deep-ml.com/math-problems/47) | medium | 2026-12-12 | [solution](math/0047-gram-schmidt-and-orthonormal-bases) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-10 | [solution](math/0024-information-theory-entropy) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-10-28 | [solution](math/0012-inverse-and-rank) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
@@ -136,9 +144,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-12-02 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-12-05 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-28 | [solution](math/0013-solving-linear-systems) |
+| [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-12 | [solution](math/0027-statistical-inference) |
 | [Substitution and Integration by Parts: ln x, Gamma Integrals and the Laplace Density](https://www.deep-ml.com/math-problems/624) | medium | 2026-12-02 | [solution](math/0624-substitution-and-integration-by-parts-ln-x-gamma-integrals-and-the-laplace-density) |
 | [The Four Fundamental Subspaces](https://www.deep-ml.com/math-problems/46) | medium | 2026-12-06 | [solution](math/0046-the-four-fundamental-subspaces) |
 | [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-12-06 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
+| [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-12-12 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-02 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-06 | [solution](math/0016-eigendecomposition-and-svd) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-28 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
@@ -153,6 +163,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-02 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-02 | [solution](intuition/average-speed-average-speed) |
 | [Best question to ask](https://www.deep-ml.com/intuition/best-question) | easy | 2026-12-10 | [solution](intuition/best-question-best-question-to-ask) |
+| [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-12 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-07 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Calls per minute](https://www.deep-ml.com/intuition/calls-per-minute) | easy | 2026-12-06 | [solution](intuition/calls-per-minute-calls-per-minute) |
 | [Collect them all](https://www.deep-ml.com/intuition/collect-them-all) | easy | 2026-12-08 | [solution](intuition/collect-them-all-collect-them-all) |
@@ -185,6 +196,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-08 | [solution](intuition/leave-room-leave-room) |
 | [Listen to your friends](https://www.deep-ml.com/intuition/listen-to-your-friends) | easy | 2026-12-06 | [solution](intuition/listen-to-your-friends-listen-to-your-friends) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-02 | [solution](intuition/match-score-match-score) |
+| [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-12 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-08 | [solution](intuition/never-say-never-never-say-never) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-02 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Output size](https://www.deep-ml.com/intuition/output-size) | easy | 2026-12-10 | [solution](intuition/output-size-output-size) |
@@ -209,6 +221,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-05 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-07 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-08 | [solution](intuition/too-small-to-store-too-small-to-store) |
+| [Twenty jelly beans](https://www.deep-ml.com/intuition/twenty-jelly-beans) | easy | 2026-12-12 | [solution](intuition/twenty-jelly-beans-twenty-jelly-beans) |
 | [Two clues](https://www.deep-ml.com/intuition/two-clues) | easy | 2026-12-08 | [solution](intuition/two-clues-two-clues) |
 | [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-08 | [solution](intuition/two-for-two-two-for-two) |
 | [Two pizza shops](https://www.deep-ml.com/intuition/two-pizza-shops) | easy | 2026-12-08 | [solution](intuition/two-pizza-shops-two-pizza-shops) |

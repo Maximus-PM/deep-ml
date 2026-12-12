@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:19:31.865Z",
+  "generated_at": "2026-12-13T08:59:23.945Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2546,6 +2546,169 @@
       "last_pushed_at": "2026-12-11T20:15:56.702Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:127": {
+      "kind": "problem",
+      "id": "127",
+      "title": "Find Captain Redbeard's Hidden Treasure",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/127",
+      "path": "problems/0127-find-captain-redbeard-s-hidden-treasure",
+      "first_solved_at": "2026-12-12T07:44:48.777Z",
+      "last_pushed_at": "2026-12-12T07:44:48.777Z",
+      "language": "python",
+      "lines": 22
+    },
+    "intuition:twenty-jelly-beans": {
+      "kind": "intuition",
+      "id": "twenty-jelly-beans",
+      "title": "Twenty jelly beans",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/twenty-jelly-beans",
+      "path": "intuition/twenty-jelly-beans-twenty-jelly-beans",
+      "first_solved_at": "2026-12-12T07:53:00.249Z",
+      "last_pushed_at": "2026-12-12T07:53:00.249Z",
+      "language": "python",
+      "lines": 7
+    },
+    "math:27": {
+      "kind": "math",
+      "id": "27",
+      "title": "Statistical Inference",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/27",
+      "path": "math/0027-statistical-inference",
+      "first_solved_at": "2026-12-12T07:56:15.809Z",
+      "last_pushed_at": "2026-12-12T07:56:15.809Z"
+    },
+    "problem:214": {
+      "kind": "problem",
+      "id": "214",
+      "title": "Chain Rule for Composite Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/214",
+      "path": "problems/0214-chain-rule-for-composite-functions",
+      "first_solved_at": "2026-12-12T15:43:35.370Z",
+      "last_pushed_at": "2026-12-12T15:43:35.370Z",
+      "language": "python",
+      "lines": 35
+    },
+    "problem:802": {
+      "kind": "problem",
+      "id": "802",
+      "title": "Stochastic Gradient Descent Step for Linear Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/802",
+      "path": "problems/0802-stochastic-gradient-descent-step-for-linear-regression",
+      "first_solved_at": "2026-12-12T16:07:09.748Z",
+      "last_pushed_at": "2026-12-12T16:07:09.748Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:2236": {
+      "kind": "problem",
+      "id": "2236",
+      "title": "Coefficient of Variation per Group with Small-Sample Correction",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/2236",
+      "path": "problems/2236-coefficient-of-variation-per-group-with-small-sample-correction",
+      "first_solved_at": "2026-12-12T16:19:53.864Z",
+      "last_pushed_at": "2026-12-12T16:19:53.864Z",
+      "language": "python",
+      "lines": 24
+    },
+    "math:104": {
+      "kind": "math",
+      "id": "104",
+      "title": "Training Error, Test Error and the Bayes Rate",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/104",
+      "path": "math/0104-training-error-test-error-and-the-bayes-rate",
+      "first_solved_at": "2026-12-12T16:25:22.847Z",
+      "last_pushed_at": "2026-12-12T16:25:22.847Z"
+    },
+    "intuition:better-than-average": {
+      "kind": "intuition",
+      "id": "better-than-average",
+      "title": "Better than guessing the average?",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/better-than-average",
+      "path": "intuition/better-than-average-better-than-guessing-the-average",
+      "first_solved_at": "2026-12-12T16:30:55.070Z",
+      "last_pushed_at": "2026-12-12T16:30:55.070Z",
+      "language": "python",
+      "lines": 14
+    },
+    "intuition:merge-common-pair": {
+      "kind": "intuition",
+      "id": "merge-common-pair",
+      "title": "Merge the most common pair",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/merge-common-pair",
+      "path": "intuition/merge-common-pair-merge-the-most-common-pair",
+      "first_solved_at": "2026-12-12T16:49:55.171Z",
+      "last_pushed_at": "2026-12-12T16:49:55.171Z",
+      "language": "python",
+      "lines": 34
+    },
+    "math:47": {
+      "kind": "math",
+      "id": "47",
+      "title": "Gram–Schmidt and Orthonormal Bases",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/47",
+      "path": "math/0047-gram-schmidt-and-orthonormal-bases",
+      "first_solved_at": "2026-12-12T16:53:15.264Z",
+      "last_pushed_at": "2026-12-12T16:53:15.264Z"
+    },
+    "problem:1163": {
+      "kind": "problem",
+      "id": "1163",
+      "title": "Dot Product of Two Sparse Vectors",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/1163",
+      "path": "problems/1163-dot-product-of-two-sparse-vectors",
+      "first_solved_at": "2026-12-12T16:57:56.523Z",
+      "last_pushed_at": "2026-12-12T16:57:56.523Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:216": {
+      "kind": "problem",
+      "id": "216",
+      "title": "Thanksgiving Feast Predictor: Softmax for Dish Selection",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/216",
+      "path": "problems/0216-thanksgiving-feast-predictor-softmax-for-dish-selection",
+      "first_solved_at": "2026-12-12T17:02:41.072Z",
+      "last_pushed_at": "2026-12-12T17:02:41.072Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:217": {
+      "kind": "problem",
+      "id": "217",
+      "title": "Derivatives of Activation Functions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/217",
+      "path": "problems/0217-derivatives-of-activation-functions",
+      "first_solved_at": "2026-12-12T17:06:22.039Z",
+      "last_pushed_at": "2026-12-12T17:06:22.039Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
