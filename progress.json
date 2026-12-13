@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:34:41.400Z",
+  "generated_at": "2026-12-13T18:21:46.048Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2783,6 +2783,17 @@
       "path": "math/0717-mcculloch-pitts-neurons-as-logic-delay-or-and-and-not",
       "first_solved_at": "2026-12-13T16:34:40.762Z",
       "last_pushed_at": "2026-12-13T16:34:40.762Z"
+    },
+    "math:718": {
+      "kind": "math",
+      "id": "718",
+      "title": "Which Truth Tables a Net Without Loops Can Compute, and at What Cost",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/718",
+      "path": "math/0718-which-truth-tables-a-net-without-loops-can-compute-and-at-what-cost",
+      "first_solved_at": "2026-12-13T18:21:44.804Z",
+      "last_pushed_at": "2026-12-13T18:21:44.804Z"
     }
   }
 }
