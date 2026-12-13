@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**220** solved · 96 problems · 0 labs · 44 math · 80 intuition
+**221** solved · 96 problems · 0 labs · 45 math · 80 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -120,6 +120,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Logarithm Basics for ML: Exponents, Rules and Log-Probabilities](https://www.deep-ml.com/math-problems/962) | easy | 2026-12-08 | [solution](math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities) |
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-12-02 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-10-28 | [solution](math/0009-matrix-basics) |
+| [McCulloch-Pitts Neurons as Logic: Delay, Or, And, And-Not](https://www.deep-ml.com/math-problems/717) | easy | 2026-12-13 | [solution](math/0717-mcculloch-pitts-neurons-as-logic-delay-or-and-and-not) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-06 | [solution](math/0030-ml-workflow-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-05 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-10-28 | [solution](math/0007-vector-operations) |
