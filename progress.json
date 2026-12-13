@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:59:27.073Z",
+  "generated_at": "2026-12-13T08:59:29.324Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2582,7 +2582,7 @@
       "url": "https://www.deep-ml.com/math-problems/27",
       "path": "math/0027-statistical-inference",
       "first_solved_at": "2026-12-12T07:56:15.809Z",
-      "last_pushed_at": "2026-12-12T07:56:15.809Z"
+      "last_pushed_at": "2026-12-13T08:59:29.321Z"
     },
     "problem:214": {
       "kind": "problem",
@@ -2632,7 +2632,7 @@
       "url": "https://www.deep-ml.com/math-problems/104",
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-12-12T16:25:22.847Z",
-      "last_pushed_at": "2026-12-12T16:25:22.847Z"
+      "last_pushed_at": "2026-12-13T08:59:29.321Z"
     },
     "intuition:better-than-average": {
       "kind": "intuition",
@@ -2669,7 +2669,7 @@
       "url": "https://www.deep-ml.com/math-problems/47",
       "path": "math/0047-gram-schmidt-and-orthonormal-bases",
       "first_solved_at": "2026-12-12T16:53:15.264Z",
-      "last_pushed_at": "2026-12-12T16:53:15.264Z"
+      "last_pushed_at": "2026-12-13T08:59:29.321Z"
     },
     "problem:1163": {
       "kind": "problem",
@@ -2719,7 +2719,7 @@
       "url": "https://www.deep-ml.com/math-problems/410",
       "path": "math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma",
       "first_solved_at": "2026-12-13T06:41:55.937Z",
-      "last_pushed_at": "2026-12-13T06:41:55.937Z"
+      "last_pushed_at": "2026-12-13T08:59:29.321Z"
     }
   }
 }
