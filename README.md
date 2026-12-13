@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**219** solved · 95 problems · 0 labs · 44 math · 80 intuition
+**220** solved · 96 problems · 0 labs · 44 math · 80 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -55,6 +55,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-06 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Recursive Least Squares for Simple Linear Regression](https://www.deep-ml.com/problems/1820) | easy | 2026-12-05 | [solution](problems/1820-recursive-least-squares-for-simple-linear-regression) |
 | [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-12-10 | [solution](problems/1105-remove-duplicates-with-distinct) |
+| [Run the Digit Network Forward](https://www.deep-ml.com/problems/1994) | easy | 2026-12-13 | [solution](problems/1994-run-the-digit-network-forward) |
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-10 | [solution](problems/1101-select-all-rows) |
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-10 | [solution](problems/1102-select-specific-columns) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-06 | [solution](problems/0024-single-neuron) |
