@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**223** solved · 96 problems · 0 labs · 47 math · 80 intuition
+**224** solved · 97 problems · 0 labs · 47 math · 80 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -75,6 +75,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Sum a Vector with a Dot Product](https://www.deep-ml.com/problems/1269) | easy | 2026-12-07 | [solution](problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product) |
 | [Tensor Puzzle: Upper-Triangular Ones Matrix](https://www.deep-ml.com/problems/1273) | easy | 2026-12-07 | [solution](problems/1273-tensor-puzzle-upper-triangular-ones-matrix) |
 | [Thanksgiving Feast Predictor: Softmax for Dish Selection](https://www.deep-ml.com/problems/216) | easy | 2026-12-12 | [solution](problems/0216-thanksgiving-feast-predictor-softmax-for-dish-selection) |
+| [The McCulloch-Pitts Neuron: Synapse Counts, a Threshold and an Absolute Veto](https://www.deep-ml.com/problems/2484) | easy | 2026-12-13 | [solution](problems/2484-the-mcculloch-pitts-neuron-synapse-counts-a-threshold-and-an-absolute-veto) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-10-28 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-05 | [solution](problems/0121-vector-element-wise-sum) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-12-05 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |

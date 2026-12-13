@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:14:57.877Z",
+  "generated_at": "2026-12-13T20:23:55.014Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2805,6 +2805,19 @@
       "path": "math/0719-relative-and-absolute-inhibition-are-equivalent-up-to-a-delay",
       "first_solved_at": "2026-12-13T20:14:56.595Z",
       "last_pushed_at": "2026-12-13T20:14:56.595Z"
+    },
+    "problem:2484": {
+      "kind": "problem",
+      "id": "2484",
+      "title": "The McCulloch-Pitts Neuron: Synapse Counts, a Threshold and an Absolute Veto",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2484",
+      "path": "problems/2484-the-mcculloch-pitts-neuron-synapse-counts-a-threshold-and-an-absolute-veto",
+      "first_solved_at": "2026-12-13T20:23:53.675Z",
+      "last_pushed_at": "2026-12-13T20:23:53.675Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
