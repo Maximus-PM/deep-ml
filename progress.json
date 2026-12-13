@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:21:46.048Z",
+  "generated_at": "2026-12-13T20:14:57.877Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2794,6 +2794,17 @@
       "path": "math/0718-which-truth-tables-a-net-without-loops-can-compute-and-at-what-cost",
       "first_solved_at": "2026-12-13T18:21:44.804Z",
       "last_pushed_at": "2026-12-13T18:21:44.804Z"
+    },
+    "math:719": {
+      "kind": "math",
+      "id": "719",
+      "title": "Relative and Absolute Inhibition Are Equivalent up to a Delay",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/719",
+      "path": "math/0719-relative-and-absolute-inhibition-are-equivalent-up-to-a-delay",
+      "first_solved_at": "2026-12-13T20:14:56.595Z",
+      "last_pushed_at": "2026-12-13T20:14:56.595Z"
     }
   }
 }
