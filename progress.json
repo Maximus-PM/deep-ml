@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:03:32.905Z",
+  "generated_at": "2026-12-14T11:54:12.179Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3035,6 +3035,19 @@
       "path": "math/0771-glorot-and-bengio-softsign-against-tanh-polynomial-tails-against-exponential-ones",
       "first_solved_at": "2026-12-14T11:03:30.959Z",
       "last_pushed_at": "2026-12-14T11:03:30.959Z"
+    },
+    "problem:1775": {
+      "kind": "problem",
+      "id": "1775",
+      "title": "Partitioned Inverse via Schur Complements",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1775",
+      "path": "problems/1775-partitioned-inverse-via-schur-complements",
+      "first_solved_at": "2026-12-14T11:54:10.440Z",
+      "last_pushed_at": "2026-12-14T11:54:10.440Z",
+      "language": "python",
+      "lines": 66
     }
   }
 }
