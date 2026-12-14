@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:53:05.461Z",
+  "generated_at": "2026-12-14T09:55:35.794Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2998,6 +2998,19 @@
       "path": "math/0720-how-far-back-a-net-can-see-longest-paths-circles-and-the-order-of-a-net",
       "first_solved_at": "2026-12-14T09:53:04.070Z",
       "last_pushed_at": "2026-12-14T09:53:04.070Z"
+    },
+    "problem:2485": {
+      "kind": "problem",
+      "id": "2485",
+      "title": "Simulate a McCulloch-Pitts Net: One Synaptic Delay per Neuron",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2485",
+      "path": "problems/2485-simulate-a-mcculloch-pitts-net-one-synaptic-delay-per-neuron",
+      "first_solved_at": "2026-12-14T09:55:34.169Z",
+      "last_pushed_at": "2026-12-14T09:55:34.169Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
