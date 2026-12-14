@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:55:35.794Z",
+  "generated_at": "2026-12-14T10:49:47.834Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3011,6 +3011,19 @@
       "last_pushed_at": "2026-12-14T09:55:34.169Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:2488": {
+      "kind": "problem",
+      "id": "2488",
+      "title": "The Heat Illusion Net of McCulloch and Pitts",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2488",
+      "path": "problems/2488-the-heat-illusion-net-of-mcculloch-and-pitts",
+      "first_solved_at": "2026-12-14T10:49:46.157Z",
+      "last_pushed_at": "2026-12-14T10:49:46.157Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
