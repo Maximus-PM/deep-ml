@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**255** solved · 113 problems · 0 labs · 51 math · 91 intuition
+**256** solved · 113 problems · 0 labs · 52 math · 91 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -168,6 +168,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-12-02 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
 | [Relative and Absolute Inhibition Are Equivalent up to a Delay](https://www.deep-ml.com/math-problems/719) | medium | 2026-12-13 | [solution](math/0719-relative-and-absolute-inhibition-are-equivalent-up-to-a-delay) |
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-12-05 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
+| [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-14 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-28 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-12 | [solution](math/0027-statistical-inference) |
 | [Subgradients, Lipschitz Smoothness and Strong Convexity](https://www.deep-ml.com/math-problems/418) | medium | 2026-12-14 | [solution](math/0418-subgradients-lipschitz-smoothness-and-strong-convexity) |

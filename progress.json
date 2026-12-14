@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:00:34.847Z",
+  "generated_at": "2026-12-14T20:25:33.897Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3213,6 +3213,17 @@
       "last_pushed_at": "2026-12-14T20:00:31.994Z",
       "language": "python",
       "lines": 7
+    },
+    "math:32": {
+      "kind": "math",
+      "id": "32",
+      "title": "Softmax and Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/32",
+      "path": "math/0032-softmax-and-cross-entropy",
+      "first_solved_at": "2026-12-14T20:25:32.683Z",
+      "last_pushed_at": "2026-12-14T20:25:32.683Z"
     }
   }
 }
