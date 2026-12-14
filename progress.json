@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:49:35.020Z",
+  "generated_at": "2026-12-14T07:53:54.932Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2909,6 +2909,19 @@
       "last_pushed_at": "2026-12-14T07:49:33.639Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:wrong-world": {
+      "kind": "intuition",
+      "id": "wrong-world",
+      "title": "Planning for the wrong world",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/wrong-world",
+      "path": "intuition/wrong-world-planning-for-the-wrong-world",
+      "first_solved_at": "2026-12-14T07:53:53.322Z",
+      "last_pushed_at": "2026-12-14T07:53:53.322Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
