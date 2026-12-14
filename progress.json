@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:42:23.057Z",
+  "generated_at": "2026-12-14T15:56:13.478Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3096,6 +3096,19 @@
       "path": "math/0028-bayesian-methods",
       "first_solved_at": "2026-12-14T15:42:21.062Z",
       "last_pushed_at": "2026-12-14T15:42:21.062Z"
+    },
+    "intuition:word-order-matters": {
+      "kind": "intuition",
+      "id": "word-order-matters",
+      "title": "Word order matters",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/word-order-matters",
+      "path": "intuition/word-order-matters-word-order-matters",
+      "first_solved_at": "2026-12-14T15:56:11.553Z",
+      "last_pushed_at": "2026-12-14T15:56:11.553Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
