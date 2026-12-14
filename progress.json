@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:49:47.834Z",
+  "generated_at": "2026-12-14T11:03:32.905Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3024,6 +3024,17 @@
       "last_pushed_at": "2026-12-14T10:49:46.157Z",
       "language": "python",
       "lines": 28
+    },
+    "math:771": {
+      "kind": "math",
+      "id": "771",
+      "title": "Glorot and Bengio: Softsign Against Tanh, Polynomial Tails Against Exponential Ones",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/771",
+      "path": "math/0771-glorot-and-bengio-softsign-against-tanh-polynomial-tails-against-exponential-ones",
+      "first_solved_at": "2026-12-14T11:03:30.959Z",
+      "last_pushed_at": "2026-12-14T11:03:30.959Z"
     }
   }
 }
