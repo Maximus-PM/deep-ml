@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**237** solved · 100 problems · 0 labs · 47 math · 90 intuition
+**238** solved · 100 problems · 0 labs · 48 math · 90 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -139,6 +139,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-12-02 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-02 | [solution](math/0011-determinants-and-trace) |
 | [Gram–Schmidt and Orthonormal Bases](https://www.deep-ml.com/math-problems/47) | medium | 2026-12-12 | [solution](math/0047-gram-schmidt-and-orthonormal-bases) |
+| [How Far Back a Net Can See: Longest Paths, Circles and the Order of a Net](https://www.deep-ml.com/math-problems/720) | medium | 2026-12-14 | [solution](math/0720-how-far-back-a-net-can-see-longest-paths-circles-and-the-order-of-a-net) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-10 | [solution](math/0024-information-theory-entropy) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-10-28 | [solution](math/0012-inverse-and-rank) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
