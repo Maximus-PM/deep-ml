@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**245** solved · 105 problems · 0 labs · 50 math · 90 intuition
+**246** solved · 105 problems · 0 labs · 51 math · 90 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -170,6 +170,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-02 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Which Truth Tables a Net Without Loops Can Compute, and at What Cost](https://www.deep-ml.com/math-problems/718) | medium | 2026-12-13 | [solution](math/0718-which-truth-tables-a-net-without-loops-can-compute-and-at-what-cost) |
 | [Woodbury, Sherman-Morrison and the Matrix Determinant Lemma](https://www.deep-ml.com/math-problems/410) | medium | 2026-12-13 | [solution](math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma) |
+| [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-14 | [solution](math/0028-bayesian-methods) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-06 | [solution](math/0016-eigendecomposition-and-svd) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-28 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 

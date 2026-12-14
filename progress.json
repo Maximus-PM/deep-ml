@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:39:49.155Z",
+  "generated_at": "2026-12-14T15:42:23.057Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3085,6 +3085,17 @@
       "path": "math/0418-subgradients-lipschitz-smoothness-and-strong-convexity",
       "first_solved_at": "2026-12-14T15:39:47.222Z",
       "last_pushed_at": "2026-12-14T15:39:47.222Z"
+    },
+    "math:28": {
+      "kind": "math",
+      "id": "28",
+      "title": "Bayesian Methods",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/28",
+      "path": "math/0028-bayesian-methods",
+      "first_solved_at": "2026-12-14T15:42:21.062Z",
+      "last_pushed_at": "2026-12-14T15:42:21.062Z"
     }
   }
 }
