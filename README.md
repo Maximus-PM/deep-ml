@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**236** solved · 99 problems · 0 labs · 47 math · 90 intuition
+**237** solved · 100 problems · 0 labs · 47 math · 90 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-12 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [Compute the Cross Product of Two 3D Vectors](https://www.deep-ml.com/problems/118) | easy | 2026-12-06 | [solution](problems/0118-compute-the-cross-product-of-two-3d-vectors) |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2026-12-11 | [solution](problems/1220-create-and-inspect-a-tensor) |
+| [Definite Integrals: Antiderivatives, Riemann Sums and Average Value](https://www.deep-ml.com/problems/2855) | easy | 2026-12-14 | [solution](problems/2855-definite-integrals-antiderivatives-riemann-sums-and-average-value) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-05 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-12-12 | [solution](problems/0217-derivatives-of-activation-functions) |
 | [Descriptive Statistics Calculator](https://www.deep-ml.com/problems/78) | easy | 2026-12-05 | [solution](problems/0078-descriptive-statistics-calculator) |

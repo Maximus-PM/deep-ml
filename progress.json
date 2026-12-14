@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:27:13.548Z",
+  "generated_at": "2026-12-14T08:39:41.277Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -2974,6 +2974,19 @@
       "last_pushed_at": "2026-12-14T08:27:11.965Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:2855": {
+      "kind": "problem",
+      "id": "2855",
+      "title": "Definite Integrals: Antiderivatives, Riemann Sums and Average Value",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/2855",
+      "path": "problems/2855-definite-integrals-antiderivatives-riemann-sums-and-average-value",
+      "first_solved_at": "2026-12-14T08:39:39.672Z",
+      "last_pushed_at": "2026-12-14T08:39:39.672Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
