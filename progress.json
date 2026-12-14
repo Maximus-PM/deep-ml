@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:12:07.651Z",
+  "generated_at": "2026-12-14T15:39:49.155Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3074,6 +3074,17 @@
       "last_pushed_at": "2026-12-14T12:12:05.902Z",
       "language": "python",
       "lines": 35
+    },
+    "math:418": {
+      "kind": "math",
+      "id": "418",
+      "title": "Subgradients, Lipschitz Smoothness and Strong Convexity",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/418",
+      "path": "math/0418-subgradients-lipschitz-smoothness-and-strong-convexity",
+      "first_solved_at": "2026-12-14T15:39:47.222Z",
+      "last_pushed_at": "2026-12-14T15:39:47.222Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**244** solved · 105 problems · 0 labs · 49 math · 90 intuition
+**245** solved · 105 problems · 0 labs · 50 math · 90 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -162,6 +162,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-12-05 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-28 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-12 | [solution](math/0027-statistical-inference) |
+| [Subgradients, Lipschitz Smoothness and Strong Convexity](https://www.deep-ml.com/math-problems/418) | medium | 2026-12-14 | [solution](math/0418-subgradients-lipschitz-smoothness-and-strong-convexity) |
 | [Substitution and Integration by Parts: ln x, Gamma Integrals and the Laplace Density](https://www.deep-ml.com/math-problems/624) | medium | 2026-12-02 | [solution](math/0624-substitution-and-integration-by-parts-ln-x-gamma-integrals-and-the-laplace-density) |
 | [The Four Fundamental Subspaces](https://www.deep-ml.com/math-problems/46) | medium | 2026-12-06 | [solution](math/0046-the-four-fundamental-subspaces) |
 | [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-12-06 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
