@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**267** solved · 121 problems · 0 labs · 55 math · 91 intuition
+**268** solved · 122 problems · 0 labs · 55 math · 91 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -109,6 +109,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement the Huber Loss Function](https://www.deep-ml.com/problems/192) | medium | 2026-12-15 | [solution](problems/0192-implement-the-huber-loss-function) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2026-12-05 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [LU Decomposition of a Square Matrix](https://www.deep-ml.com/problems/333) | medium | 2026-12-05 | [solution](problems/0333-lu-decomposition-of-a-square-matrix) |
+| [Matrix Rank](https://www.deep-ml.com/problems/329) | medium | 2026-12-15 | [solution](problems/0329-matrix-rank) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-10-28 | [solution](problems/0009-matrix-times-matrix) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-12-14 | [solution](problems/0007-matrix-transformation) |
 | [Mini-Batch Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/803) | medium | 2026-12-14 | [solution](problems/0803-mini-batch-gradient-descent-step-for-linear-regression) |
