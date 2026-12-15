@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:24:04.949Z",
+  "generated_at": "2026-12-15T07:54:20.348Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3259,6 +3259,17 @@
       "path": "math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise",
       "first_solved_at": "2026-12-15T07:24:02.888Z",
       "last_pushed_at": "2026-12-15T07:24:02.888Z"
+    },
+    "math:650": {
+      "kind": "math",
+      "id": "650",
+      "title": "What Each Loss Estimates: Mean, Median, Quantile and Frequency",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/650",
+      "path": "math/0650-what-each-loss-estimates-mean-median-quantile-and-frequency",
+      "first_solved_at": "2026-12-15T07:54:18.412Z",
+      "last_pushed_at": "2026-12-15T07:54:18.412Z"
     }
   }
 }

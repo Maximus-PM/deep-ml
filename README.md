@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**259** solved · 114 problems · 0 labs · 54 math · 91 intuition
+**260** solved · 114 problems · 0 labs · 55 math · 91 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -179,6 +179,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-12-06 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-12-12 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-02 | [solution](math/0008-vector-norms-and-linear-independence) |
+| [What Each Loss Estimates: Mean, Median, Quantile and Frequency](https://www.deep-ml.com/math-problems/650) | medium | 2026-12-15 | [solution](math/0650-what-each-loss-estimates-mean-median-quantile-and-frequency) |
 | [Which Truth Tables a Net Without Loops Can Compute, and at What Cost](https://www.deep-ml.com/math-problems/718) | medium | 2026-12-13 | [solution](math/0718-which-truth-tables-a-net-without-loops-can-compute-and-at-what-cost) |
 | [Woodbury, Sherman-Morrison and the Matrix Determinant Lemma](https://www.deep-ml.com/math-problems/410) | medium | 2026-12-13 | [solution](math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-14 | [solution](math/0028-bayesian-methods) |
