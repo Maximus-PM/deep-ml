@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**264** solved · 118 problems · 0 labs · 55 math · 91 intuition
+**265** solved · 119 problems · 0 labs · 55 math · 91 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -66,6 +66,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-10 | [solution](problems/1101-select-all-rows) |
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-10 | [solution](problems/1102-select-specific-columns) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-06 | [solution](problems/0024-single-neuron) |
+| [Smooth L1 Loss with a Beta Parameter](https://www.deep-ml.com/problems/1372) | easy | 2026-12-15 | [solution](problems/1372-smooth-l1-loss-with-a-beta-parameter) |
 | [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-10 | [solution](problems/1104-sort-results-with-order-by) |
 | [Tensor Puzzle: Circular Roll by One](https://www.deep-ml.com/problems/1277) | easy | 2026-12-09 | [solution](problems/1277-tensor-puzzle-circular-roll-by-one) |
 | [Tensor Puzzle: Extract the Diagonal](https://www.deep-ml.com/problems/1271) | easy | 2026-12-07 | [solution](problems/1271-tensor-puzzle-extract-the-diagonal) |

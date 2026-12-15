@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:22:18.504Z",
+  "generated_at": "2026-12-15T08:32:32.811Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3322,6 +3322,19 @@
       "last_pushed_at": "2026-12-15T08:22:15.844Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1372": {
+      "kind": "problem",
+      "id": "1372",
+      "title": "Smooth L1 Loss with a Beta Parameter",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1372",
+      "path": "problems/1372-smooth-l1-loss-with-a-beta-parameter",
+      "first_solved_at": "2026-12-15T08:32:30.716Z",
+      "last_pushed_at": "2026-12-15T08:32:30.716Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
