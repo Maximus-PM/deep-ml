@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**265** solved · 119 problems · 0 labs · 55 math · 91 intuition
+**266** solved · 120 problems · 0 labs · 55 math · 91 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -97,6 +97,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Check if Matrix is Positive Definite](https://www.deep-ml.com/problems/332) | medium | 2026-12-06 | [solution](problems/0332-check-if-matrix-is-positive-definite) |
 | [Cholesky at Work: Triangular Solves, Log-Determinant and MVN Sampling](https://www.deep-ml.com/problems/1776) | medium | 2026-12-14 | [solution](problems/1776-cholesky-at-work-triangular-solves-log-determinant-and-mvn-sampling) |
 | [Cholesky Decomposition](https://www.deep-ml.com/problems/334) | medium | 2026-12-05 | [solution](problems/0334-cholesky-decomposition) |
+| [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-15 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Distance to the Previous and Next True, Vectorized](https://www.deep-ml.com/problems/2195) | medium | 2026-12-09 | [solution](problems/2195-distance-to-the-previous-and-next-true-vectorized) |
 | [Dot Product of Two Sparse Vectors](https://www.deep-ml.com/problems/1163) | medium | 2026-12-12 | [solution](problems/1163-dot-product-of-two-sparse-vectors) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-10 | [solution](problems/0205-entropy-cross-entropy) |
