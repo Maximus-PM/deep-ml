@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:25:33.897Z",
+  "generated_at": "2026-12-15T07:02:45.329Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3224,6 +3224,19 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-14T20:25:32.683Z",
       "last_pushed_at": "2026-12-14T20:25:32.683Z"
+    },
+    "problem:990": {
+      "kind": "problem",
+      "id": "990",
+      "title": "Learning Rate Range Finder for Linear Regression",
+      "difficulty": "easy",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/990",
+      "path": "problems/0990-learning-rate-range-finder-for-linear-regression",
+      "first_solved_at": "2026-12-15T07:02:43.443Z",
+      "last_pushed_at": "2026-12-15T07:02:43.443Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
