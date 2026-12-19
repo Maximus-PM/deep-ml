@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:41:57.543Z",
+  "generated_at": "2026-12-19T14:14:57.784Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3452,6 +3452,17 @@
       "last_pushed_at": "2026-12-19T06:41:56.616Z",
       "language": "python",
       "lines": 21
+    },
+    "math:83": {
+      "kind": "math",
+      "id": "83",
+      "title": "Type I and Type II Error, Power, and the Uniform Null",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/83",
+      "path": "math/0083-type-i-and-type-ii-error-power-and-the-uniform-null",
+      "first_solved_at": "2026-12-19T14:14:56.945Z",
+      "last_pushed_at": "2026-12-19T14:14:56.945Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**274** solved · 125 problems · 0 labs · 55 math · 94 intuition
+**275** solved · 125 problems · 0 labs · 56 math · 94 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -189,6 +189,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Four Fundamental Subspaces](https://www.deep-ml.com/math-problems/46) | medium | 2026-12-06 | [solution](math/0046-the-four-fundamental-subspaces) |
 | [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-12-06 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-12-12 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
+| [Type I and Type II Error, Power, and the Uniform Null](https://www.deep-ml.com/math-problems/83) | medium | 2026-12-19 | [solution](math/0083-type-i-and-type-ii-error-power-and-the-uniform-null) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-02 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [What Each Loss Estimates: Mean, Median, Quantile and Frequency](https://www.deep-ml.com/math-problems/650) | medium | 2026-12-15 | [solution](math/0650-what-each-loss-estimates-mean-median-quantile-and-frequency) |
 | [Which Truth Tables a Net Without Loops Can Compute, and at What Cost](https://www.deep-ml.com/math-problems/718) | medium | 2026-12-13 | [solution](math/0718-which-truth-tables-a-net-without-loops-can-compute-and-at-what-cost) |
