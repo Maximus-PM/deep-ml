@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**277** solved · 127 problems · 0 labs · 56 math · 94 intuition
+**278** solved · 128 problems · 0 labs · 56 math · 94 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -62,6 +62,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-06 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Recursive Least Squares for Simple Linear Regression](https://www.deep-ml.com/problems/1820) | easy | 2026-12-05 | [solution](problems/1820-recursive-least-squares-for-simple-linear-regression) |
 | [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-12-10 | [solution](problems/1105-remove-duplicates-with-distinct) |
+| [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-20 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-14 | [solution](problems/0003-reshape-matrix) |
 | [Run the Digit Network Forward](https://www.deep-ml.com/problems/1994) | easy | 2026-12-13 | [solution](problems/1994-run-the-digit-network-forward) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-14 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
