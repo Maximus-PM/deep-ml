@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**275** solved · 125 problems · 0 labs · 56 math · 94 intuition
+**276** solved · 126 problems · 0 labs · 56 math · 94 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -123,6 +123,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Partitioned Inverse via Schur Complements](https://www.deep-ml.com/problems/1775) | medium | 2026-12-14 | [solution](problems/1775-partitioned-inverse-via-schur-complements) |
 | [Product Rule for Derivatives](https://www.deep-ml.com/problems/309) | medium | 2026-12-06 | [solution](problems/0309-product-rule-for-derivatives) |
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-12-05 | [solution](problems/0312-quotient-rule-for-derivatives) |
+| [RBF Network: Design Matrix, Bandwidth, and XOR](https://www.deep-ml.com/problems/1836) | medium | 2026-12-20 | [solution](problems/1836-rbf-network-design-matrix-bandwidth-and-xor) |
 | [Simulate a McCulloch-Pitts Net: One Synaptic Delay per Neuron](https://www.deep-ml.com/problems/2485) | medium | 2026-12-14 | [solution](problems/2485-simulate-a-mcculloch-pitts-net-one-synaptic-delay-per-neuron) |
 | [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-12-06 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-12-06 | [solution](problems/0842-standardscaler-fit-and-transform) |

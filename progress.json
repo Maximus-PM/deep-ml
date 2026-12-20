@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:14:57.784Z",
+  "generated_at": "2026-12-20T08:18:01.259Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3463,6 +3463,19 @@
       "path": "math/0083-type-i-and-type-ii-error-power-and-the-uniform-null",
       "first_solved_at": "2026-12-19T14:14:56.945Z",
       "last_pushed_at": "2026-12-19T14:14:56.945Z"
+    },
+    "problem:1836": {
+      "kind": "problem",
+      "id": "1836",
+      "title": "RBF Network: Design Matrix, Bandwidth, and XOR",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1836",
+      "path": "problems/1836-rbf-network-design-matrix-bandwidth-and-xor",
+      "first_solved_at": "2026-12-20T08:18:00.431Z",
+      "last_pushed_at": "2026-12-20T08:18:00.431Z",
+      "language": "python",
+      "lines": 68
     }
   }
 }
