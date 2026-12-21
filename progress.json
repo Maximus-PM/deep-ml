@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:21:48.006Z",
+  "generated_at": "2026-12-21T20:27:54.133Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3617,6 +3617,17 @@
       "last_pushed_at": "2026-12-21T20:21:47.376Z",
       "language": "python",
       "lines": 36
+    },
+    "math:360": {
+      "kind": "math",
+      "id": "360",
+      "title": "The Gamma Family: Exponential, Chi-Squared and Inverse-Gamma as Special Cases",
+      "difficulty": "easy",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/360",
+      "path": "math/0360-the-gamma-family-exponential-chi-squared-and-inverse-gamma-as-special-cases",
+      "first_solved_at": "2026-12-21T20:27:53.164Z",
+      "last_pushed_at": "2026-12-21T20:27:53.164Z"
     }
   }
 }

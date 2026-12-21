@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**287** solved · 136 problems · 0 labs · 57 math · 94 intuition
+**288** solved · 136 problems · 0 labs · 58 math · 94 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -165,6 +165,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [McCulloch-Pitts Neurons as Logic: Delay, Or, And, And-Not](https://www.deep-ml.com/math-problems/717) | easy | 2026-12-13 | [solution](math/0717-mcculloch-pitts-neurons-as-logic-delay-or-and-and-not) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-06 | [solution](math/0030-ml-workflow-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-05 | [solution](math/0019-probability-fundamentals) |
+| [The Gamma Family: Exponential, Chi-Squared and Inverse-Gamma as Special Cases](https://www.deep-ml.com/math-problems/360) | easy | 2026-12-21 | [solution](math/0360-the-gamma-family-exponential-chi-squared-and-inverse-gamma-as-special-cases) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-10-28 | [solution](math/0007-vector-operations) |
 | [What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant](https://www.deep-ml.com/math-problems/277) | easy | 2026-12-10 | [solution](math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-12-07 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
