@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**286** solved · 135 problems · 0 labs · 57 math · 94 intuition
+**287** solved · 136 problems · 0 labs · 57 math · 94 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -137,6 +137,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-12-06 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-12-06 | [solution](problems/0842-standardscaler-fit-and-transform) |
 | [Stochastic Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/802) | medium | 2026-12-12 | [solution](problems/0802-stochastic-gradient-descent-step-for-linear-regression) |
+| [Taylor Polynomials Around Any Point and the Radius of Convergence of ln(x)](https://www.deep-ml.com/problems/2856) | medium | 2026-12-21 | [solution](problems/2856-taylor-polynomials-around-any-point-and-the-radius-of-convergence-of-ln-x) |
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-12-09 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |
 | [Tensor Puzzle: Compress — Keep True Positions](https://www.deep-ml.com/problems/1279) | medium | 2026-12-09 | [solution](problems/1279-tensor-puzzle-compress-keep-true-positions) |
 | [Tensor Puzzle: Cumulative Sum via Triangular Matmul](https://www.deep-ml.com/problems/1274) | medium | 2026-12-07 | [solution](problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul) |

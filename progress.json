@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:07:56.098Z",
+  "generated_at": "2026-12-21T20:21:48.006Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3604,6 +3604,19 @@
       "path": "math/0727-alpha-beta-and-gamma-systems-where-the-value-goes",
       "first_solved_at": "2026-12-21T13:07:55.646Z",
       "last_pushed_at": "2026-12-21T13:07:55.646Z"
+    },
+    "problem:2856": {
+      "kind": "problem",
+      "id": "2856",
+      "title": "Taylor Polynomials Around Any Point and the Radius of Convergence of ln(x)",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/2856",
+      "path": "problems/2856-taylor-polynomials-around-any-point-and-the-radius-of-convergence-of-ln-x",
+      "first_solved_at": "2026-12-21T20:21:47.376Z",
+      "last_pushed_at": "2026-12-21T20:21:47.376Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
