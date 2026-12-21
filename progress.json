@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:53:36.146Z",
+  "generated_at": "2026-12-21T13:07:56.098Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3593,6 +3593,17 @@
       "last_pushed_at": "2026-12-21T10:53:34.953Z",
       "language": "python",
       "lines": 16
+    },
+    "math:727": {
+      "kind": "math",
+      "id": "727",
+      "title": "Alpha, Beta and Gamma Systems: Where the Value Goes",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/727",
+      "path": "math/0727-alpha-beta-and-gamma-systems-where-the-value-goes",
+      "first_solved_at": "2026-12-21T13:07:55.646Z",
+      "last_pushed_at": "2026-12-21T13:07:55.646Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**285** solved · 135 problems · 0 labs · 56 math · 94 intuition
+**286** solved · 135 problems · 0 labs · 57 math · 94 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -152,6 +152,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Alpha, Beta and Gamma Systems: Where the Value Goes](https://www.deep-ml.com/math-problems/727) | easy | 2026-12-21 | [solution](math/0727-alpha-beta-and-gamma-systems-where-the-value-goes) |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-02 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-05 | [solution](math/0018-descriptive-statistics) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-05 | [solution](math/0033-expectation-and-variance-algebra) |
