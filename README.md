@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**283** solved · 133 problems · 0 labs · 56 math · 94 intuition
+**284** solved · 134 problems · 0 labs · 56 math · 94 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -113,6 +113,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-10 | [solution](problems/0205-entropy-cross-entropy) |
 | [Find Captain Redbeard's Hidden Treasure](https://www.deep-ml.com/problems/127) | medium | 2026-12-12 | [solution](problems/0127-find-captain-redbeard-s-hidden-treasure) |
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-12-13 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
+| [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-21 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Implement PReLU Forward and Backward Pass](https://www.deep-ml.com/problems/98) | medium | 2026-12-13 | [solution](problems/0098-implement-prelu-forward-and-backward-pass) |
 | [Implement Reduced Row Echelon Form (RREF) Function](https://www.deep-ml.com/problems/48) | medium | 2026-12-13 | [solution](problems/0048-implement-reduced-row-echelon-form-rref-function) |
 | [Implement the Huber Loss Function](https://www.deep-ml.com/problems/192) | medium | 2026-12-15 | [solution](problems/0192-implement-the-huber-loss-function) |

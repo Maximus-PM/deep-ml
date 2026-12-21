@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:21:36.717Z",
+  "generated_at": "2026-12-21T07:25:25.334Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3567,6 +3567,19 @@
       "last_pushed_at": "2026-12-21T07:21:36.132Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:1223": {
+      "kind": "problem",
+      "id": "1223",
+      "title": "Gradient of a Weighted Sum of Squares",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1223",
+      "path": "problems/1223-gradient-of-a-weighted-sum-of-squares",
+      "first_solved_at": "2026-12-21T07:25:24.680Z",
+      "last_pushed_at": "2026-12-21T07:25:24.680Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
