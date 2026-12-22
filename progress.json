@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:25:17.206Z",
+  "generated_at": "2026-12-22T11:44:08.254Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3730,6 +3730,19 @@
       "last_pushed_at": "2026-12-22T11:25:15.208Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:943": {
+      "kind": "problem",
+      "id": "943",
+      "title": "Tokenizer with Unknown and End-of-Text Tokens",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/943",
+      "path": "problems/0943-tokenizer-with-unknown-and-end-of-text-tokens",
+      "first_solved_at": "2026-12-22T11:44:07.017Z",
+      "last_pushed_at": "2026-12-22T11:44:07.017Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }

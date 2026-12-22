@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**296** solved · 141 problems · 0 labs · 59 math · 96 intuition
+**297** solved · 142 problems · 0 labs · 59 math · 96 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -99,6 +99,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Derivative Along a Path: Multivariable Chain Rule with a Finite-Difference Check](https://www.deep-ml.com/problems/2858) | easy | 2026-12-14 | [solution](problems/2858-the-derivative-along-a-path-multivariable-chain-rule-with-a-finite-difference-check) |
 | [The Heat Illusion Net of McCulloch and Pitts](https://www.deep-ml.com/problems/2488) | easy | 2026-12-14 | [solution](problems/2488-the-heat-illusion-net-of-mcculloch-and-pitts) |
 | [The McCulloch-Pitts Neuron: Synapse Counts, a Threshold and an Absolute Veto](https://www.deep-ml.com/problems/2484) | easy | 2026-12-13 | [solution](problems/2484-the-mcculloch-pitts-neuron-synapse-counts-a-threshold-and-an-absolute-veto) |
+| [Tokenizer with Unknown and End-of-Text Tokens](https://www.deep-ml.com/problems/943) | easy | 2026-12-22 | [solution](problems/0943-tokenizer-with-unknown-and-end-of-text-tokens) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-10-28 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-05 | [solution](problems/0121-vector-element-wise-sum) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-12-05 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
