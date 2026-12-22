@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:50:28.409Z",
+  "generated_at": "2026-12-22T18:24:11.015Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3832,6 +3832,19 @@
       "last_pushed_at": "2026-12-22T16:50:27.382Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:952": {
+      "kind": "problem",
+      "id": "952",
+      "title": "BPE Pre-Tokenization with Whitespace Marking",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/952",
+      "path": "problems/0952-bpe-pre-tokenization-with-whitespace-marking",
+      "first_solved_at": "2026-12-22T18:24:09.830Z",
+      "last_pushed_at": "2026-12-22T18:24:09.830Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }
