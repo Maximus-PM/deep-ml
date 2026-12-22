@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**288** solved · 136 problems · 0 labs · 58 math · 94 intuition
+**289** solved · 136 problems · 0 labs · 59 math · 94 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -182,6 +182,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-10 | [solution](math/0024-information-theory-entropy) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-10-28 | [solution](math/0012-inverse-and-rank) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
+| [Least Absolute Deviations as a Linear Program](https://www.deep-ml.com/math-problems/456) | medium | 2026-12-22 | [solution](math/0456-least-absolute-deviations-as-a-linear-program) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-05 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-12-15 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |
 | [Limits of 0/0 Forms and L'Hôpital's Rule](https://www.deep-ml.com/math-problems/961) | medium | 2026-12-04 | [solution](math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule) |
