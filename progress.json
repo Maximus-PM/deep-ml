@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:06:45.312Z",
+  "generated_at": "2026-12-22T16:30:32.958Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3793,6 +3793,19 @@
       "path": "math/0042-margins-and-soft-margin-svms",
       "first_solved_at": "2026-12-22T16:06:43.966Z",
       "last_pushed_at": "2026-12-22T16:06:43.966Z"
+    },
+    "problem:950": {
+      "kind": "problem",
+      "id": "950",
+      "title": "BPE Encode Text Using Merge Table",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/950",
+      "path": "problems/0950-bpe-encode-text-using-merge-table",
+      "first_solved_at": "2026-12-22T16:30:31.738Z",
+      "last_pushed_at": "2026-12-22T16:30:31.738Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
