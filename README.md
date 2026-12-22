@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**298** solved · 143 problems · 0 labs · 59 math · 96 intuition
+**299** solved · 144 problems · 0 labs · 59 math · 96 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Entropy Accounting for a Joint Table](https://www.deep-ml.com/problems/1732) | easy | 2026-12-10 | [solution](problems/1732-entropy-accounting-for-a-joint-table) |
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-12-05 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-10 | [solution](problems/1103-filter-rows-with-where) |
+| [Find Most Frequent Token Pair for BPE](https://www.deep-ml.com/problems/948) | easy | 2026-12-22 | [solution](problems/0948-find-most-frequent-token-pair-for-bpe) |
 | [GeLU Activation Function ](https://www.deep-ml.com/problems/147) | easy | 2026-12-10 | [solution](problems/0147-gelu-activation-function) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-12-05 | [solution](problems/0308-gradient-direction-and-magnitude) |
 | [Gradient of a Square with Autograd](https://www.deep-ml.com/problems/1222) | easy | 2026-12-21 | [solution](problems/1222-gradient-of-a-square-with-autograd) |
