@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:42:28.233Z",
+  "generated_at": "2026-12-22T16:50:28.409Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3819,6 +3819,19 @@
       "last_pushed_at": "2026-12-22T16:42:27.097Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:330": {
+      "kind": "problem",
+      "id": "330",
+      "title": "Compute the Null Space (Kernel) of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/330",
+      "path": "problems/0330-compute-the-null-space-kernel-of-a-matrix",
+      "first_solved_at": "2026-12-22T16:50:27.382Z",
+      "last_pushed_at": "2026-12-22T16:50:27.382Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
