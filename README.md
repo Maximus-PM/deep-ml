@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**311** solved · 149 problems · 0 labs · 61 math · 101 intuition
+**312** solved · 150 problems · 0 labs · 61 math · 101 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -117,6 +117,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Check if Matrix is Positive Definite](https://www.deep-ml.com/problems/332) | medium | 2026-12-06 | [solution](problems/0332-check-if-matrix-is-positive-definite) |
 | [Cholesky at Work: Triangular Solves, Log-Determinant and MVN Sampling](https://www.deep-ml.com/problems/1776) | medium | 2026-12-14 | [solution](problems/1776-cholesky-at-work-triangular-solves-log-determinant-and-mvn-sampling) |
 | [Cholesky Decomposition](https://www.deep-ml.com/problems/334) | medium | 2026-12-05 | [solution](problems/0334-cholesky-decomposition) |
+| [Compile a Logical Expression into a Net from the Four Elementary Nets](https://www.deep-ml.com/problems/2486) | medium | 2026-12-23 | [solution](problems/2486-compile-a-logical-expression-into-a-net-from-the-four-elementary-nets) |
 | [Compute the Null Space (Kernel) of a Matrix](https://www.deep-ml.com/problems/330) | medium | 2026-12-22 | [solution](problems/0330-compute-the-null-space-kernel-of-a-matrix) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-15 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-19 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:59:16.288Z",
+  "generated_at": "2026-12-23T13:40:50.363Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3921,6 +3921,19 @@
       "last_pushed_at": "2026-12-23T12:59:14.627Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:2486": {
+      "kind": "problem",
+      "id": "2486",
+      "title": "Compile a Logical Expression into a Net from the Four Elementary Nets",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2486",
+      "path": "problems/2486-compile-a-logical-expression-into-a-net-from-the-four-elementary-nets",
+      "first_solved_at": "2026-12-23T13:40:48.927Z",
+      "last_pushed_at": "2026-12-23T13:40:48.927Z",
+      "language": "python",
+      "lines": 64
     }
   }
 }
