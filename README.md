@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**306** solved · 149 problems · 0 labs · 61 math · 96 intuition
+**307** solved · 149 problems · 0 labs · 61 math · 97 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -286,6 +286,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Output size](https://www.deep-ml.com/intuition/output-size) | easy | 2026-12-10 | [solution](intuition/output-size-output-size) |
 | [Pick the sick one](https://www.deep-ml.com/intuition/pick-the-sick-one) | easy | 2026-12-14 | [solution](intuition/pick-the-sick-one-pick-the-sick-one) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-14 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
+| [Protect what matters](https://www.deep-ml.com/intuition/protect-what-matters) | easy | 2026-12-23 | [solution](intuition/protect-what-matters-protect-what-matters) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-07 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-07 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2026-12-10 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
