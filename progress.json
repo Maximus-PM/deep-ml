@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:40:50.363Z",
+  "generated_at": "2026-12-23T13:44:46.807Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3934,6 +3934,19 @@
       "last_pushed_at": "2026-12-23T13:40:48.927Z",
       "language": "python",
       "lines": 64
+    },
+    "problem:2487": {
+      "kind": "problem",
+      "id": "2487",
+      "title": "From a Truth Table to a Net: One Neuron per True Row",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2487",
+      "path": "problems/2487-from-a-truth-table-to-a-net-one-neuron-per-true-row",
+      "first_solved_at": "2026-12-23T13:44:45.196Z",
+      "last_pushed_at": "2026-12-23T13:44:45.196Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
