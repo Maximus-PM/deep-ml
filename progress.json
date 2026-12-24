@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:44:46.807Z",
+  "generated_at": "2026-12-24T07:53:05.689Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3947,6 +3947,19 @@
       "last_pushed_at": "2026-12-23T13:44:45.196Z",
       "language": "python",
       "lines": 40
+    },
+    "intuition:did-it-see-the-ear": {
+      "kind": "intuition",
+      "id": "did-it-see-the-ear",
+      "title": "Did it see the ear?",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/did-it-see-the-ear",
+      "path": "intuition/did-it-see-the-ear-did-it-see-the-ear",
+      "first_solved_at": "2026-12-24T07:53:04.658Z",
+      "last_pushed_at": "2026-12-24T07:53:04.658Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
