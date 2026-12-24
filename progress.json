@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:27:37.743Z",
+  "generated_at": "2026-12-24T10:35:23.959Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3986,6 +3986,19 @@
       "last_pushed_at": "2026-12-24T10:27:36.960Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:did-the-box-hit": {
+      "kind": "intuition",
+      "id": "did-the-box-hit",
+      "title": "Did the box hit?",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/did-the-box-hit",
+      "path": "intuition/did-the-box-hit-did-the-box-hit",
+      "first_solved_at": "2026-12-24T10:35:23.024Z",
+      "last_pushed_at": "2026-12-24T10:35:23.024Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
