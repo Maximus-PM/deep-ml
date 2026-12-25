@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**325** solved · 154 problems · 0 labs · 64 math · 107 intuition
+**326** solved · 155 problems · 0 labs · 64 math · 107 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -119,6 +119,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Cholesky Decomposition](https://www.deep-ml.com/problems/334) | medium | 2026-12-05 | [solution](problems/0334-cholesky-decomposition) |
 | [Compile a Logical Expression into a Net from the Four Elementary Nets](https://www.deep-ml.com/problems/2486) | medium | 2026-12-23 | [solution](problems/2486-compile-a-logical-expression-into-a-net-from-the-four-elementary-nets) |
 | [Compute the Null Space (Kernel) of a Matrix](https://www.deep-ml.com/problems/330) | medium | 2026-12-22 | [solution](problems/0330-compute-the-null-space-kernel-of-a-matrix) |
+| [Compute Total Probability using Law of Total Probability](https://www.deep-ml.com/problems/244) | medium | 2026-12-25 | [solution](problems/0244-compute-total-probability-using-law-of-total-probability) |
 | [Conditional Probability from Joint Distribution](https://www.deep-ml.com/problems/180) | medium | 2026-12-25 | [solution](problems/0180-conditional-probability-from-joint-distribution) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-15 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-19 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
