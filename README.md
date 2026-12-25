@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**323** solved · 152 problems · 0 labs · 64 math · 107 intuition
+**324** solved · 153 problems · 0 labs · 64 math · 107 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -132,6 +132,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement PReLU Forward and Backward Pass](https://www.deep-ml.com/problems/98) | medium | 2026-12-13 | [solution](problems/0098-implement-prelu-forward-and-backward-pass) |
 | [Implement Reduced Row Echelon Form (RREF) Function](https://www.deep-ml.com/problems/48) | medium | 2026-12-13 | [solution](problems/0048-implement-reduced-row-echelon-form-rref-function) |
 | [Implement the Huber Loss Function](https://www.deep-ml.com/problems/192) | medium | 2026-12-15 | [solution](problems/0192-implement-the-huber-loss-function) |
+| [Inverse-Transform Sampling from a Uniform RNG](https://www.deep-ml.com/problems/1243) | medium | 2026-12-25 | [solution](problems/1243-inverse-transform-sampling-from-a-uniform-rng) |
 | [Jacobian Matrix Calculation](https://www.deep-ml.com/problems/202) | medium | 2026-12-15 | [solution](problems/0202-jacobian-matrix-calculation) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2026-12-05 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [LU Decomposition of a Square Matrix](https://www.deep-ml.com/problems/333) | medium | 2026-12-05 | [solution](problems/0333-lu-decomposition-of-a-square-matrix) |
