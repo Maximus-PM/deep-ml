@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:06:55.592Z",
+  "generated_at": "2026-12-25T12:03:05.127Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -4010,6 +4010,17 @@
       "path": "math/0116-convolution-arithmetic-and-parameter-sharing",
       "first_solved_at": "2026-12-25T08:06:54.859Z",
       "last_pushed_at": "2026-12-25T08:06:54.859Z"
+    },
+    "math:476": {
+      "kind": "math",
+      "id": "476",
+      "title": "Receptive Fields: Stacked 3x3 Filters, Strides and Dilation",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/476",
+      "path": "math/0476-receptive-fields-stacked-3x3-filters-strides-and-dilation",
+      "first_solved_at": "2026-12-25T12:03:04.153Z",
+      "last_pushed_at": "2026-12-25T12:03:04.153Z"
     }
   }
 }
