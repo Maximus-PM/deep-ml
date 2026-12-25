@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**317** solved · 151 problems · 0 labs · 61 math · 105 intuition
+**318** solved · 151 problems · 0 labs · 62 math · 105 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -191,6 +191,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-06 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-06 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-12-05 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |
+| [Convolution Arithmetic and Parameter Sharing](https://www.deep-ml.com/math-problems/116) | medium | 2026-12-25 | [solution](math/0116-convolution-arithmetic-and-parameter-sharing) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-12-02 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-02 | [solution](math/0011-determinants-and-trace) |
 | [Gram–Schmidt and Orthonormal Bases](https://www.deep-ml.com/math-problems/47) | medium | 2026-12-12 | [solution](math/0047-gram-schmidt-and-orthonormal-bases) |

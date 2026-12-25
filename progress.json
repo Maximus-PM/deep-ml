@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:35:23.959Z",
+  "generated_at": "2026-12-25T08:06:55.592Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -3999,6 +3999,17 @@
       "last_pushed_at": "2026-12-24T10:35:23.024Z",
       "language": "python",
       "lines": 19
+    },
+    "math:116": {
+      "kind": "math",
+      "id": "116",
+      "title": "Convolution Arithmetic and Parameter Sharing",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/116",
+      "path": "math/0116-convolution-arithmetic-and-parameter-sharing",
+      "first_solved_at": "2026-12-25T08:06:54.859Z",
+      "last_pushed_at": "2026-12-25T08:06:54.859Z"
     }
   }
 }
