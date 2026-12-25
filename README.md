@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**321** solved · 151 problems · 0 labs · 63 math · 107 intuition
+**322** solved · 152 problems · 0 labs · 63 math · 107 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -144,6 +144,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-12-14 | [solution](problems/0313-numerical-gradient-checking) |
 | [Partial Derivatives of Multivariable Functions](https://www.deep-ml.com/problems/215) | medium | 2026-12-05 | [solution](problems/0215-partial-derivatives-of-multivariable-functions) |
 | [Partitioned Inverse via Schur Complements](https://www.deep-ml.com/problems/1775) | medium | 2026-12-14 | [solution](problems/1775-partitioned-inverse-via-schur-complements) |
+| [Polynomial Regression Fit](https://www.deep-ml.com/problems/801) | medium | 2026-12-25 | [solution](problems/0801-polynomial-regression-fit) |
 | [Product Rule for Derivatives](https://www.deep-ml.com/problems/309) | medium | 2026-12-06 | [solution](problems/0309-product-rule-for-derivatives) |
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-12-05 | [solution](problems/0312-quotient-rule-for-derivatives) |
 | [RBF Network: Design Matrix, Bandwidth, and XOR](https://www.deep-ml.com/problems/1836) | medium | 2026-12-20 | [solution](problems/1836-rbf-network-design-matrix-bandwidth-and-xor) |
