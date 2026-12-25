@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:31:47.956Z",
+  "generated_at": "2026-12-25T14:35:38.019Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -4034,6 +4034,19 @@
       "last_pushed_at": "2026-12-25T14:31:47.205Z",
       "language": "python",
       "lines": 16
+    },
+    "intuition:find-the-patch": {
+      "kind": "intuition",
+      "id": "find-the-patch",
+      "title": "Find the patch",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/find-the-patch",
+      "path": "intuition/find-the-patch-find-the-patch",
+      "first_solved_at": "2026-12-25T14:35:37.276Z",
+      "last_pushed_at": "2026-12-25T14:35:37.276Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
