@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:31:09.445Z",
+  "generated_at": "2026-12-25T19:32:12.378Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -4060,6 +4060,17 @@
       "last_pushed_at": "2026-12-25T18:31:08.595Z",
       "language": "python",
       "lines": 19
+    },
+    "math:29": {
+      "kind": "math",
+      "id": "29",
+      "title": "Probabilistic Models",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/29",
+      "path": "math/0029-probabilistic-models",
+      "first_solved_at": "2026-12-25T19:32:11.462Z",
+      "last_pushed_at": "2026-12-25T19:32:11.462Z"
     }
   }
 }
