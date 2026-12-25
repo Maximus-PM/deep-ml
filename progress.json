@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:19:58.278Z",
+  "generated_at": "2026-12-25T20:32:54.918Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -4110,6 +4110,19 @@
       "last_pushed_at": "2026-12-25T20:19:53.000Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:1722": {
+      "kind": "problem",
+      "id": "1722",
+      "title": "Test Independence, Conditional Independence and Pairwise vs Mutual Independence on a Joint Table",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1722",
+      "path": "problems/1722-test-independence-conditional-independence-and-pairwise-vs-mutual-independence-on-a-joint-table",
+      "first_solved_at": "2026-12-25T20:32:53.859Z",
+      "last_pushed_at": "2026-12-25T20:32:53.859Z",
+      "language": "python",
+      "lines": 68
     }
   }
 }

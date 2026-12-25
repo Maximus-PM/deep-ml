@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**326** solved · 155 problems · 0 labs · 64 math · 107 intuition
+**327** solved · 156 problems · 0 labs · 64 math · 107 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -163,6 +163,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Flatten a Matrix by Indexing](https://www.deep-ml.com/problems/1284) | medium | 2026-12-09 | [solution](problems/1284-tensor-puzzle-flatten-a-matrix-by-indexing) |
 | [Tensor Puzzle: Scatter-Add into Bins](https://www.deep-ml.com/problems/1283) | medium | 2026-12-09 | [solution](problems/1283-tensor-puzzle-scatter-add-into-bins) |
 | [Tensor Puzzle: Sequence Mask by Lengths](https://www.deep-ml.com/problems/1281) | medium | 2026-12-09 | [solution](problems/1281-tensor-puzzle-sequence-mask-by-lengths) |
+| [Test Independence, Conditional Independence and Pairwise vs Mutual Independence on a Joint Table](https://www.deep-ml.com/problems/1722) | medium | 2026-12-25 | [solution](problems/1722-test-independence-conditional-independence-and-pairwise-vs-mutual-independence-on-a-joint-table) |
 | [Woodbury, Sherman-Morrison and the Determinant Lemma](https://www.deep-ml.com/problems/1774) | medium | 2026-12-14 | [solution](problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma) |
 | [Implement the Conjugate Gradient Method for Solving Linear Systems](https://www.deep-ml.com/problems/63) | hard | 2026-12-14 | [solution](problems/0063-implement-the-conjugate-gradient-method-for-solving-linear-systems) |
 | [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-12-14 | [solution](problems/0201-qr-decomposition) |
