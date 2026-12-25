@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**328** solved · 157 problems · 0 labs · 64 math · 107 intuition
+**329** solved · 158 problems · 0 labs · 64 math · 107 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -129,6 +129,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Dot Product of Two Sparse Vectors](https://www.deep-ml.com/problems/1163) | medium | 2026-12-12 | [solution](problems/1163-dot-product-of-two-sparse-vectors) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-10 | [solution](problems/0205-entropy-cross-entropy) |
 | [Find Captain Redbeard's Hidden Treasure](https://www.deep-ml.com/problems/127) | medium | 2026-12-12 | [solution](problems/0127-find-captain-redbeard-s-hidden-treasure) |
+| [Find the column space of a matrix](https://www.deep-ml.com/problems/68) | medium | 2026-12-25 | [solution](problems/0068-find-the-column-space-of-a-matrix) |
 | [From a Truth Table to a Net: One Neuron per True Row](https://www.deep-ml.com/problems/2487) | medium | 2026-12-23 | [solution](problems/2487-from-a-truth-table-to-a-net-one-neuron-per-true-row) |
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-12-13 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-21 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
