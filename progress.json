@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:03:05.127Z",
+  "generated_at": "2026-12-25T14:31:47.956Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -4021,6 +4021,19 @@
       "path": "math/0476-receptive-fields-stacked-3x3-filters-strides-and-dilation",
       "first_solved_at": "2026-12-25T12:03:04.153Z",
       "last_pushed_at": "2026-12-25T12:03:04.153Z"
+    },
+    "intuition:one-box-per-face": {
+      "kind": "intuition",
+      "id": "one-box-per-face",
+      "title": "One box per face",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/one-box-per-face",
+      "path": "intuition/one-box-per-face-one-box-per-face",
+      "first_solved_at": "2026-12-25T14:31:47.205Z",
+      "last_pushed_at": "2026-12-25T14:31:47.205Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }

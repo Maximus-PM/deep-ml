@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**319** solved · 151 problems · 0 labs · 63 math · 105 intuition
+**320** solved · 151 problems · 0 labs · 63 math · 106 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -293,6 +293,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-08 | [solution](intuition/never-say-never-never-say-never) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-02 | [solution](intuition/odd-one-out-odd-one-out) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-22 | [solution](intuition/one-bad-batch-one-bad-batch) |
+| [One box per face](https://www.deep-ml.com/intuition/one-box-per-face) | easy | 2026-12-25 | [solution](intuition/one-box-per-face-one-box-per-face) |
 | [One step size per direction](https://www.deep-ml.com/intuition/one-step-size-per-direction) | easy | 2026-12-18 | [solution](intuition/one-step-size-per-direction-one-step-size-per-direction) |
 | [Output size](https://www.deep-ml.com/intuition/output-size) | easy | 2026-12-10 | [solution](intuition/output-size-output-size) |
 | [Pick the sick one](https://www.deep-ml.com/intuition/pick-the-sick-one) | easy | 2026-12-14 | [solution](intuition/pick-the-sick-one-pick-the-sick-one) |
