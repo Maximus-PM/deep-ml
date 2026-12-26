@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:03:22.614Z",
+  "generated_at": "2026-12-26T18:06:34.151Z",
   "items": {
     "problem:128": {
       "kind": "problem",
@@ -4188,6 +4188,17 @@
       "last_pushed_at": "2026-12-25T21:03:21.675Z",
       "language": "python",
       "lines": 19
+    },
+    "math:48": {
+      "kind": "math",
+      "id": "48",
+      "title": "Pseudoinverse and Minimum-Norm Least Squares",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/48",
+      "path": "math/0048-pseudoinverse-and-minimum-norm-least-squares",
+      "first_solved_at": "2026-12-26T18:06:33.302Z",
+      "last_pushed_at": "2026-12-26T18:06:33.302Z"
     }
   }
 }

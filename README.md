@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**332** solved · 161 problems · 0 labs · 64 math · 107 intuition
+**333** solved · 161 problems · 0 labs · 65 math · 107 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -221,6 +221,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-12-02 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-12-02 | [solution](math/0014-orthogonality-and-projections) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-12-02 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
+| [Pseudoinverse and Minimum-Norm Least Squares](https://www.deep-ml.com/math-problems/48) | medium | 2026-12-26 | [solution](math/0048-pseudoinverse-and-minimum-norm-least-squares) |
 | [Receptive Fields: Stacked 3x3 Filters, Strides and Dilation](https://www.deep-ml.com/math-problems/476) | medium | 2026-12-25 | [solution](math/0476-receptive-fields-stacked-3x3-filters-strides-and-dilation) |
 | [Relative and Absolute Inhibition Are Equivalent up to a Delay](https://www.deep-ml.com/math-problems/719) | medium | 2026-12-13 | [solution](math/0719-relative-and-absolute-inhibition-are-equivalent-up-to-a-delay) |
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-12-05 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
